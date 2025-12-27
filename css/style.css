@@ -1,0 +1,302 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #fff8f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #d35400;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f5c16c;
+}
+
+/* Hamburger */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #fff;
+}
+
+/* Hero Section */
+.hero {
+    background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 600px;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.hero .btn {
+    padding: 12px 30px;
+    background-color: #f5c16c;
+    color: #d35400;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+.hero .btn:hover {
+    background-color: #d35400;
+    color: #fff;
+}
+
+
+/* Sections */
+section {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #d35400;
+}
+
+
+
+/* -----------------------------
+   About Section (Card Style)
+----------------------------- */
+.about {
+    padding: 80px 50px;
+    background-color: #fff3e0;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 36px;
+    color: #d35400;
+    margin-bottom: 40px;
+}
+
+/* Card Container */
+.about-card {
+    display: flex;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    max-width: 1000px;
+    margin: 0 auto;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover Effect */
+.about-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* Image Section */
+.about-image {
+    flex: 1;
+    background-color: #f5c16c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.about-image img {
+    width: 150px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+}
+
+/* Text Section */
+.about-text {
+    flex: 2;
+    padding: 40px;
+    text-align: left;
+}
+
+.about-text h3 {
+    color: #d35400;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.about-text ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+
+
+
+
+/* -----------------------------
+   Menu Section
+----------------------------- */
+.menu {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: #fff8f0;
+}
+
+.menu h2 {
+    font-size: 36px;
+    color: #d35400;
+    margin-bottom: 40px;
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
+.menu-card {
+    background-color: #fff3e0;
+    padding: 25px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 250px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.menu-card img {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.menu-card h3 {
+    color: #d35400;
+    margin-bottom: 10px;
+}
+
+.menu-card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+
+
+
+/* About Image */
+.about img {
+    width: 100px;
+    margin-top: 20px;
+}
+
+/* Contact Form */
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact input, .contact textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    resize: none;
+}
+
+.contact button {
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    background-color: #d35400;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.contact button:hover {
+    background-color: #f5c16c;
+    color: #d35400;
+}
+
+/* Footer */
+footer {
+    background-color: #d35400;
+    color: #fff;
+    padding: 20px 50px;
+    text-align: center;
+}
+
+footer a {
+    color: #f5c16c;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

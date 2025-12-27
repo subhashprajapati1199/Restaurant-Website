@@ -1,0 +1,141 @@
+/* -----------------------------
+   Responsive: Tablet & Mobile
+----------------------------- */
+
+/* Tablet and below (1024px) */
+@media screen and (max-width: 1024px) {
+    /* About Card stacked */
+    .about-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text, .about-image {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .about-text ul {
+        margin-left: 0;
+        text-align: left;
+    }
+
+    /* Menu grid adjustments */
+    .menu-items {
+        gap: 25px;
+    }
+
+    /* Contact form smaller padding */
+    .contact form {
+        gap: 15px;
+    }
+}
+
+/* Mobile & small tablets (768px) */
+@media screen and (max-width: 768px) {
+    /* Navbar hamburger menu visible */
+    .hamburger {
+        display: block;
+    }
+
+    nav ul {
+        position: absolute;
+        top: 65px;
+        left: -100%;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        background-color: #d35400;
+        transition: left 0.3s ease-in-out;
+        padding: 20px 0;
+    }
+
+    nav ul.active {
+        left: 0;
+    }
+
+    nav ul li {
+        margin: 15px 0;
+    }
+
+    /* Hero section font size adjustments */
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    /* Menu cards smaller width */
+    .menu-card {
+        max-width: 90%;
+        padding: 20px;
+    }
+
+    .menu-items {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 20px;
+    }
+
+    /* About Section font adjustments */
+    .about h2 {
+        font-size: 28px;
+    }
+
+    .about-text h3 {
+        font-size: 20px;
+    }
+
+    .about-text p {
+        font-size: 14px;
+    }
+
+    .about-image img {
+        width: 120px;
+    }
+}
+
+/* Small Mobile Devices (480px) */
+@media screen and (max-width: 480px) {
+    section {
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .menu-items {
+        gap: 15px;
+    }
+
+    .menu-card {
+        padding: 15px;
+    }
+
+    .about-image img {
+        width: 100px;
+    }
+
+    .about-text h3 {
+        font-size: 18px;
+    }
+
+    .about-text p {
+        font-size: 13px;
+    }
+
+    .contact form {
+        width: 100%;
+        gap: 10px;
+    }
+
+    footer {
+        padding: 20px 15px;
+    }
+}
